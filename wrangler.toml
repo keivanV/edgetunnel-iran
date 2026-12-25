@@ -9,9 +9,10 @@ keep_vars = true
 [observability]
 enabled = true
 
+
 [[kv_namespaces]]
 binding = "KV"
-id = "1d7830f929bd447da81881c244211022"
+id = "93ff32d201f3459eac933248ef287fba"
 
 [vars]
 PRELOAD_RACE_DIAL = "1"
