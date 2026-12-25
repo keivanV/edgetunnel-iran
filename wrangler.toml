@@ -12,7 +12,7 @@ enabled = true
 
 [[kv_namespaces]]
 binding = "KV"
-id = "93ff32d201f3459eac933248ef287fba"
+id = "e04018bc4c33428ca16bf5c627373405"
 
 [vars]
 PRELOAD_RACE_DIAL = "1"
